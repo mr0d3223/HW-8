@@ -1,0 +1,155 @@
+/* =====================================================
+   Color Palette
+   =====================================================
+   #1E90FF – Primary Blue (Header)
+   #F4F4F9 – Light Gray (Background)
+   #FFD700 – Gold (Accent / Footer)
+   #333333 – Dark Gray (Text)
+===================================================== */
+
+
+/* Global Styles
+------------------------------------*/
+body {
+  font-family: 'Roboto', sans-serif;
+  background:
+    #F4F4F9 url('../images/background.jpg') center/cover no-repeat fixed;
+  color: #333333;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Poppins', sans-serif; /* Heading font */
+    color: #333333;
+    margin-top: 0;
+}
+
+h1 {
+    font-size: 2.5em;
+    font-weight: 600;
+}
+
+h2 {
+    font-size: 1.8em;
+    font-weight: 500;
+}
+
+h3 {
+    font-size: 1.3em;
+    font-weight: 500;
+}
+
+/* =====================================================
+   Navigation Menu
+   ===================================================== */
+.main-nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background-color: rgba(30, 144, 255, 0.95); /* Primary blue with transparency */
+  padding: 15px 0;
+  text-align: center;
+  z-index: 1000;
+}
+
+.main-nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 10px 20px;
+  transition: background-color 0.3s ease;
+}
+
+.main-nav a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+  border-radius: 5px;
+}
+
+/* Add spacing to avoid content hiding under the fixed nav */
+body {
+  padding-top: 70px;
+}
+
+/* Header & Footer
+------------------------------------*/
+header, footer {
+    text-align: center;
+    background-color: #1E90FF;
+    color: white;
+    padding: 30px 20px;
+}
+
+footer {
+    background-color: #FFD700;
+    color: #333333;
+    padding: 20px;
+}
+
+footer a {w
+    color: #333333;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+
+/* Work Experience
+------------------------------------*/
+.work {
+  background-color: rgba(30,144,255,0.9); 
+  padding: 50px;
+  margin: 20px auto;
+  max-width: 950px;
+  color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2); }
+
+.education {
+    background-color: rgba(255, 255, 255, 0.85); 
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 800px;
+    border-radius: 10px;
+}
+
+/* Box Model Fix */
+* {
+  box-sizing: border-box;
+}
+
+/* Content Wrapper */
+.content-wrap {
+  max-width: 950px;
+  margin: 0 auto;
+  padding: 50px;
+  overflow: hidden; /* ensures floated elements stay inside */
+}
+
+.profile-img {
+  width: 300px;
+  border-radius: 50%;
+  float: left;
+  margin-right: 30px;
+}
+
+.contact-info a {
+  padding: 10px;
+  display: inline-block;
+}
+.column-narrow {
+  width: 30%;
+  float: left;
+  padding-right: 3%;
+  min-height: 175px;
+}
+
+.column-wide {
+  width: 70%;
+  float: left;
+  min-height: 225px;
+}
